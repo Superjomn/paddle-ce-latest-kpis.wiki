@@ -6,7 +6,8 @@ paddlepaddle 代码库merge时，会触跑CE模型。 与前一次的评价指�
 
 ## 接入方法
 ### 环境准备
-安装python3.4及以上版本， pip install xonsh
+安装python3.4及以上版本， 
+pip install xonsh
 git clone https://github.com/PaddlePaddle/continuous_evaluation continuous_evaluation
 cd continuous_evaluation
 git clone https://github.com/Superjomn/paddle-ce-latest-kpis tasks
@@ -14,7 +15,7 @@ git clone https://github.com/Superjomn/paddle-ce-latest-kpis tasks
 
 ### 模型改造
 
-** 1.增加接口脚本：** 
+** 1.增加接口脚本**
 在模型目录增加continuous_evaluation.py， 在里面设置支持的评价指标和其阈值
 目前支持的评价指标有， 精确度：acc， 损失函数：cost，耗时：duration
 
