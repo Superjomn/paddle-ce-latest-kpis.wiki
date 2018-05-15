@@ -19,8 +19,7 @@ git clone https://github.com/Superjomn/paddle-ce-latest-kpis tasks
 目前支持的评价指标有， 精确度：acc， 损失函数：cost，耗时：duration
 
 
-示例： 
-
+示例
 import os
 import sys
 sys.path.append(os.environ['ceroot'])
