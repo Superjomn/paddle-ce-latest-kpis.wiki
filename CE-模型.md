@@ -6,9 +6,8 @@ paddlepaddle 代码库merge时，会触跑CE模型。 与前一次的评价指�
 
 ## 接入方法
 ### 环境准备
-安装python3.4及以上版本， 
-pip install xonsh
-git clone https://github.com/PaddlePaddle/continuous_evaluation continuous_evaluation
+安装python3.4及以上版本， 以及xonsh \\
+git clone https://github.com/PaddlePaddle/continuous_evaluation continuous_evaluation \\
 cd continuous_evaluation
 git clone https://github.com/Superjomn/paddle-ce-latest-kpis tasks
 目前tasks中已经有一些基础模型，你可以在此加入新的模型。
