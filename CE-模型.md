@@ -14,7 +14,8 @@ git clone https://github.com/Superjomn/paddle-ce-latest-kpis tasks
 
 ### 模型改造
 
-1.在模型目录下配置相应的接口脚本： continuous_evaluation.py， 在里面设置支持的评价指标和其阈值
+** 1.增加接口脚本：** 
+在模型目录增加continuous_evaluation.py， 在里面设置支持的评价指标和其阈值
 目前支持的评价指标有， 精确度：acc， 损失函数：cost，耗时：duration
 
 
@@ -24,7 +25,7 @@ import os
 import sys
 sys.path.append(os.environ['ceroot'])
 from kpi import CostKpi, DurationKpi, AccKpi
-### kpy定义在脚本：https://github.com/PaddlePaddle/continuous_evaluation/blob/develop/kpi.py
+##kpy定义在脚本：https://github.com/PaddlePaddle/continuous_evaluation/blob/develop/kpi.py
 
 train_acc_kpi = AccKpi('train_acc', 0.05) #0.05 标示阈值
 test_acc_kpi = AccKpi('test_acc', 0.05)
@@ -37,7 +38,7 @@ tracking_kpis = [
 
 
 
-2.模型的train.py 或model.py的修改
+**2.模型的train.py 或model.py的修改**
 
 ##其中评价指标对象从ce框架中import
 from continuous_evaluation import (train_acc_kpi, test_acc_kpi,
@@ -49,7 +50,7 @@ from continuous_evaluation import (train_acc_kpi, test_acc_kpi,
         train_duration_kpi.add_record(pass_end - pass_start)
 
 
-3.增加run.xsh 启动脚本
+**3.增加run.xsh 启动脚本**
 
 #!/usr/bin/env xonsh
 import sys
